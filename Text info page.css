@@ -1,0 +1,117 @@
+/* General body styles */
+body {
+    font-family: 'Arial', sans-serif;
+margin: 0;
+padding: 0;
+background-image: url(mytask/123.jpg); /* Add the URL of your background image here */
+background-size: cover; /* Ensures the image covers the entire screen */
+background-position: center; /* Centers the background image */
+color: #ffffff;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: flex-start;
+min-height: 100vh;       
+}
+
+/* Header styles */
+h1 {
+    margin-top: 20px;
+    font-size: 3rem;
+    text-align: center;
+    color: #6c63ff;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Button container */
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px 0;
+    gap: 15px;
+}
+
+/* Language buttons */
+button {
+    background: linear-gradient(135deg, #6c63ff, #ff4081);
+    border: none;
+    padding: 15px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #ff4081, #6c63ff);
+    transform: scale(1.05);
+}
+
+/* Content frame styles */
+#content-frame {
+    width: 90%;
+    max-width: 800px;
+    background: #1e1e1e;
+    color: #e0e0e0;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+    overflow-y: auto;
+    max-height: 400px;
+}
+
+#content-frame h2 {
+    font-size: 2rem;
+    color: #6c63ff;
+}
+
+#content-frame p {
+    margin-bottom: 15px;
+}
+
+pre {
+    background-color: #2c2c2c;
+    padding: 10px;
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 1rem;
+    overflow-x: auto;
+}
+
+/* Back button */
+.back-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #6c63ff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #9a89ff;
+    transform: scale(1.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    button {
+        font-size: 1rem;
+        padding: 10px 20px;
+    }
+
+    #content-frame {
+        padding: 15px;
+    }
+}

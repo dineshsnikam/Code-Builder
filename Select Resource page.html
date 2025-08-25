@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Resource Type - Code Builder</title>
+    <link rel="stylesheet" href="Select Resource page.css">
+
+</head>
+<body>
+
+    <!-- Floating shapes for dynamic look -->
+    <div class="floating"></div>
+    <div class="floating"></div>
+    <div class="floating"></div>
+    <div class="floating"></div>
+
+    <div class="container">
+        <h1>Select Resource Type</h1>
+        <p>Choose whether you want to explore coding videos or read text-based guides.</p>
+
+        <div class="options">
+            <!-- Option for videos -->
+            <div>
+                <button class="option videos" onclick="openModal('videos')">
+                    <i class="fa fa-video"></i>
+                    Explore Videos
+                </button>
+            </div>
+            <!-- Option for text -->
+            <div>
+                <button class="option text" onclick="openModal('text')">
+                    <i class="fa fa-file-alt"></i>
+                    Text Information
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- The Modal for Popup -->
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title">Resource Details</h2>
+            <p id="modal-text">Information about the selected resource will appear here.</p>
+            <button id="continue-btn" onclick="goToNextPage()">Continue</button>
+        </div>
+    </div>
+
+    <script src="Select Resource page.js"></script>
+
+</body>
+</html>

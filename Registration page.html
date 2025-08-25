@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Code Builder</title>
+    <link rel="stylesheet" href="Registration page.css">
+
+</head>
+<body>
+    <div class="container">
+        <h2>Register to Code Builder</h2>
+        <form name="submit-to-google-sheet">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            </div>
+            
+            <!-- Hidden fields for date and time -->
+            <input type="hidden" id="date" name="date">
+            <input type="hidden" id="time" name="time">
+
+            <div class="form-group">
+                <input type="submit" value="Register">
+            </div>
+        </form>
+
+        <!-- Back Button -->
+        <div class="back-button">
+            <a href="javascript:history.back()"><span>&larr; Back</span></a>
+        </div>
+    </div>
+    <script src="Registration page.js"></script>
+
+</body>
+</html>

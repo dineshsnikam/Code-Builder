@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Code Builder</title>
+    <link rel="stylesheet" href="Login.css">
+
+    
+</head>
+<body>
+
+    <!-- Login container -->
+    <div class="login-container">
+        <h2>Login to Code Builder</h2>
+
+        <!-- Login form -->
+        <form id="loginForm" name="submit-to-google-sheet" method="get">
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+            <input type="hidden" id="date" name="date">
+            <input type="hidden" id="time" name="time">
+
+            <input type="submit" value="Login">
+        </form>
+
+        <div class="thank-you-message" id="thankYouMessage">
+            Thank you for logging in!
+        </div>
+
+        <a href="#" class="forgot-password">Forgot your password?</a>
+
+        <!-- Back button -->
+        <a href="Home page.html" class="back-button">← Back to Home</a>
+    </div>
+
+    <script src="login page.js"></script>
+
+
+</body>
+</html>

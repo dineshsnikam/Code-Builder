@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Languages Info</title>
+    <link rel="stylesheet" href="Text info page.css">
+
+</head>
+<body>
+
+<!-- Back Button -->
+<button class="back-button" onclick="goBack()">← Back</button>
+
+<h1>Programming Languages</h1>
+
+<!-- Button Container -->
+<div class="button-container">
+    <button onclick="showInfo('HTML')">HTML</button>
+    <button onclick="showInfo('CSS')">CSS</button>
+    <button onclick="showInfo('JavaScript')">JavaScript</button>
+    <button onclick="showInfo('React')">React</button>
+    <button onclick="showInfo('Python')">Python</button>
+    <button onclick="showInfo('PHP')">PHP</button>
+    <button onclick="showInfo('Java')">Java</button>
+    <button onclick="showInfo('CSharp')">C#</button>
+    <button onclick="showInfo('CPP')">C++</button>
+</div>
+
+<!-- Content Frame -->
+<div id="content-frame">
+    Click a button to display information here.
+</div>
+
+<script>
+    // Function to display information dynamically
+    function showInfo(language) {
+        const content = {
+            "HTML": `
+                <h2>HTML</h2>
+                <p>HTML (HyperText Markup Language) is used to structure web pages. It provides a way to describe the content of web pages using elements and tags.</p>
+                <h3>Features:</h3>
+                <ul>
+                    <li>Easy to learn and use</li>
+                    <li>Builds the structure of websites</li>
+                    <li>Supports multimedia</li>
+                </ul>
+                <h3>Example:</h3>
+                <pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+                </pre>
+            `,
+            "CSS": `
+                <h2>CSS</h2>
+                <p>CSS (Cascading Style Sheets) styles HTML content, controlling layout, colors, and fonts.</p>
+                <h3>Features:</h3>
+                <ul>
+                    <li>Separation of content and design</li>
+                    <li>Reusability and consistency</li>
+                </ul>
+                <h3>Example:</h3>
+                <pre>body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}</pre>
+            `,
+            "JavaScript": `
+                <h2>JavaScript</h2>
+                <p>JavaScript enables interactivity in web pages, such as form validation, dynamic updates, and event handling.</p>
+                <h3>Features:</h3>
+                <ul>
+                    <li>Dynamic content manipulation</li>
+                    <li>Client-side scripting</li>
+                </ul>
+                <h3>Example:</h3>
+                <pre>document.getElementById('btn').addEventListener('click', function() {
+    alert('Hello, JavaScript!');
+});</pre>
+            `,
+            "React": `
+                <h2>React</h2>
+                <p>React is a JavaScript library for building user interfaces with reusable components.</p>
+                <h3>Features:</h3>
+                <ul>
+                    <li>Component-based architecture</li>
+                    <li>Virtual DOM</li>
+                </ul>
+            `,
+            "Python": `
+                <h2>Python</h2>
+                <p>Python is a high-level, interpreted programming language known for its simplicity and readability.</p>
+                <h3>Features:</h3>
+                <ul>
+                    <li>Simple and readable syntax</li>
+                    <li>Large standard library</li>
+                    <li>Supports multiple programming paradigms</li>
+                </ul>
+                <h3>Example:</h3>
+                <pre>print("Hello, World!")</pre>
+            `,
+            "PHP": `
+                <h2>PHP</h2>
+                <p>PHP is a widely-used server-side scripting language for creating dynamic web pages and web applications.</p>
+                <h3>Features:</h3>
+                <ul>
+                    <li>Embedded within HTML</li>
+                    <li>Easy to learn</li>
+                    <li>Good for web development</li>
+                </ul>
+                <h3>Example:</h3>
+                <pre>&lt;?php
+echo "Hello, World!";
+?&gt;</pre>
+            `,
+            "Java": `
+                <h2>Java</h2>
+                <p>Java is a popular, class-based, object-oriented programming language that can run on any device that supports the Java Virtual Machine (JVM).</p>
+                <h3>Features:</h3>
+                <ul>
+                    <li>Platform-independent (write once, run anywhere)</li>
+                    <li>Rich API and powerful libraries</li>
+                </ul>
+                <h3>Example:</h3>
+                <pre>public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}</pre>
+            `,
+            "CSharp": `
+                <h2>C#</h2>
+                <p>C# (C-Sharp) is a modern, object-oriented programming language developed by Microsoft, primarily used for building Windows applications and web services.</p>
+                <h3>Features:</h3>
+                <ul>
+                    <li>Strongly typed</li>
+                    <li>Integrated with .NET framework</li>
+                    <li>Supports LINQ and async programming</li>
+                </ul>
+                <h3>Example:</h3>
+                <pre>using System;
+                public class Program {
+                    public static void Main() {
+                        Console.WriteLine("Hello, World!");
+                    }
+                }</pre>
+            `,
+            "CPP": `
+                <h2>C++</h2>
+                <p>C++ is a high-performance programming language widely used for system programming, game development, and applications requiring real-time processing.</p>
+                <h3>Features:</h3>
+                <ul>
+                    <li>Object-oriented programming</li>
+                    <li>Low-level memory manipulation</li>
+                    <li>Highly efficient</li>
+                </ul>
+                <h3>Example:</h3>
+                <pre>#include <iostream>
+                using namespace std;
+                int main() {
+                    cout << "Hello, World!" << endl;
+                    return 0;
+                }</pre>
+            `
+        };
+
+        // Display the content for the selected language
+        document.getElementById("content-frame").innerHTML = content[language];
+    }
+
+    // Go back to the main page
+    function goBack() {
+        window.history.back();
+    }
+</script>
+
+</body>
+</html>
